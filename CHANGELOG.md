@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.2.3] - 2026-12-22
+
+- Descriptions and JSON-LD say 5x AWS Certified, the number of active AWS certifications on Credly (they said 6x)
+
 ## [2.2.2] - 2026-10-24
 
 - CSP `style-src` no longer allows `'unsafe-inline'` on the landing and 404 pages; both pages take all their styles from style.css, so nothing inline needed it
