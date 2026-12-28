@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.2.4] - 2026-12-28
+
+- The landing page carries the Simple Analytics text badge, which its free plan requires
+
 ## [2.2.3] - 2026-12-22
 
 - Descriptions and JSON-LD say 5x AWS Certified, the number of active AWS certifications on Credly (they said 6x)
