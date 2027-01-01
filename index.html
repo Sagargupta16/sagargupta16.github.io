@@ -1,7 +1,10 @@
 <!DOCTYPE html>
 <html lang="en" data-redirect="instant">
 <head>
-  <!-- Google Analytics -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Analytics. Keep it above the Content-Security-Policy tag, which blocks inline scripts after it -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PFFMG7D8DP"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -9,8 +12,7 @@
     gtag('js', new Date());
     gtag('config', 'G-PFFMG7D8DP');
   </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Sagar Gupta - ProServe (Cloud Consultant) - DevOps/MLOps at AWS | 5x AWS Certified | Building AI agents, cloud infrastructure, and full-stack applications">
   <meta name="keywords" content="Sagar Gupta, AWS, DevOps, MLOps, Cloud Consultant, AI Agents, Full Stack Developer, Terraform, Python, React">
   <meta name="author" content="Sagar Gupta">
@@ -19,7 +21,7 @@
   <meta http-equiv="refresh" content="0;url=https://sagargupta.online/portfolio-react/">
 
   <!-- Content Security Policy -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://www.googletagmanager.com; img-src 'self' https://queue.simpleanalyticscdn.com https://www.google-analytics.com; style-src 'self'; connect-src https://simpleanalyticscdn.com https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://www.googletagmanager.com; img-src 'self' https://queue.simpleanalyticscdn.com https://www.googletagmanager.com https://*.google-analytics.com; style-src 'self'; connect-src https://queue.simpleanalyticscdn.com https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
@@ -27,13 +29,17 @@
   <meta property="og:title" content="Sagar Gupta - ProServe (Cloud Consultant) - DevOps/MLOps at AWS">
   <meta property="og:description" content="5x AWS Certified | Building AI agents, cloud infrastructure, and full-stack applications">
   <meta property="og:image" content="https://sagargupta.online/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sagar Gupta, ProServe (Cloud Consultant) - DevOps/MLOps at AWS, 5x AWS Certified">
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://sagargupta.online/">
-  <meta property="twitter:title" content="Sagar Gupta - ProServe (Cloud Consultant) - DevOps/MLOps at AWS">
-  <meta property="twitter:description" content="5x AWS Certified | Building AI agents, cloud infrastructure, and full-stack applications">
-  <meta property="twitter:image" content="https://sagargupta.online/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://sagargupta.online/">
+  <meta name="twitter:title" content="Sagar Gupta - ProServe (Cloud Consultant) - DevOps/MLOps at AWS">
+  <meta name="twitter:description" content="5x AWS Certified | Building AI agents, cloud infrastructure, and full-stack applications">
+  <meta name="twitter:image" content="https://sagargupta.online/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Sagar Gupta, ProServe (Cloud Consultant) - DevOps/MLOps at AWS, 5x AWS Certified">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -65,7 +71,7 @@
       "https://www.linkedin.com/in/sagar-gupta-16-10/",
       "https://www.instagram.com/sagar_sethh/",
       "https://x.com/Sagargupta1610",
-      "https://leetcode.com/u/Sagargupta16"
+      "https://leetcode.com/u/Sagargupta1610/"
     ],
     "knowsAbout": ["AWS", "DevOps", "MLOps", "Terraform", "Python", "React", "CI/CD", "Cloud Infrastructure", "Docker", "Kubernetes"]
   }
@@ -74,7 +80,7 @@
   <title>Sagar Gupta - ProServe (Cloud Consultant) - DevOps/MLOps at AWS</title>
   <link rel="canonical" href="https://sagargupta.online/portfolio-react/">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/style.css">
 
@@ -82,7 +88,7 @@
   <script src="/redirect.js"></script>
 </head>
 <body>
-  <!-- Fallback UI — only visible if both JS and meta-refresh fail -->
+  <!-- Fallback UI, only visible if both JS and meta-refresh fail -->
   <main class="container">
     <div class="icon-wrap" aria-hidden="true">
       <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">

@@ -1,5 +1,5 @@
 /* ============================================
-   sagargupta.online — Dark Glassmorphism
+   sagargupta.online - Dark Glassmorphism
    ============================================ */
 
 /* --- Reset --- */
@@ -11,6 +11,11 @@
   padding: 0;
 }
 
+/* Dark scrollbar */
+:root {
+  color-scheme: dark;
+}
+
 /* --- Dark Animated Background --- */
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
@@ -19,6 +24,7 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 100vh;
+  min-height: 100dvh;
   background: #0a0a0f;
   background-image:
     radial-gradient(ellipse 80% 60% at 50% 0%, rgba(88, 60, 180, 0.25) 0%, transparent 60%),
@@ -27,7 +33,7 @@ body {
   color: #e8e8f0;
   text-align: center;
   padding: 24px;
-  overflow: hidden;
+  overflow-x: hidden;
   position: relative;
 }
 
@@ -250,7 +256,7 @@ p strong {
 .loading {
   margin-top: 32px;
   font-size: 0.82em;
-  color: rgba(200, 200, 220, 0.35);
+  color: rgba(220, 220, 235, 0.6);
   display: flex;
   align-items: center;
   justify-content: center;
