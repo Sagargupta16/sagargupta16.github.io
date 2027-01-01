@@ -1,0 +1,28 @@
+<!-- Source of og-image.png. The README says how to render it. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0f"/>
+      <stop offset=".5" stop-color="#1a1a38"/>
+      <stop offset="1" stop-color="#0a0a14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b3a3ff"/>
+      <stop offset="1" stop-color="#7c5ce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1120" height="550" rx="20" fill="none" stroke="#a08cff" stroke-opacity=".25" stroke-width="2"/>
+
+  <g transform="translate(936 84)">
+    <rect width="164" height="164" rx="36" fill="#16162a" stroke="#a08cff" stroke-opacity=".3" stroke-width="2"/>
+    <text x="82" y="110" font-size="78" font-weight="700" fill="url(#accent)" text-anchor="middle">SG</text>
+  </g>
+
+  <text x="96" y="214" font-size="104" font-weight="700" letter-spacing="-2" fill="#f4f4fb">Sagar Gupta</text>
+  <text x="100" y="306" font-size="40" fill="#d3d3e4">ProServe (Cloud Consultant) - DevOps/MLOps at AWS</text>
+  <rect x="100" y="352" width="300" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="100" y="426" font-size="34" fill="#a9a9c4">5x AWS Certified | AI Agents | Cloud Infrastructure</text>
+  <text x="100" y="478" font-size="34" fill="#a9a9c4">Full-Stack Development | Open Source Contributor</text>
+  <text x="1100" y="548" font-size="30" font-weight="600" fill="#b3a3ff" text-anchor="end">sagargupta.online</text>
+</svg>

@@ -1,0 +1,15 @@
+direction: right
+groups:
+  repo: { type: box, label: This repo }
+nodes:
+  visitor: { icon: "generic:user", label: Visitor }
+  index: { icon: "tabler:file-type-html", label: index.html, in: repo }
+  missing: { icon: "tabler:error-404", label: 404.html, in: repo }
+  portfolio: { icon: "tabler:app-window", label: Portfolio, note: "/portfolio-react/" }
+  project: { icon: "github:repo", label: Project sites, note: "each from its own repo" }
+edges:
+  - visitor -> index: bare domain
+  - visitor -> missing: no such project
+  - index -> portfolio: at once
+  - missing -> portfolio: after 5 s
+  - visitor -> project: /ledger-sync/ and others

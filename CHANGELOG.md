@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.3.0] - 2027-01-01
+
+- A link to the bare domain keeps its `?query` and `#section` on the way to the portfolio; both were dropped
+- The share image says 5x AWS Certified and the current job title (it said 6x and the old title), and its source is now `assets/og-image.svg`
+- JSON-LD links the LeetCode profile that exists, `Sagargupta1610` (it was `Sagargupta16`)
+- CSP lets Simple Analytics send its data to `queue.simpleanalyticscdn.com` on both pages, and Google Analytics use its regional hosts on the landing page
+- `favicon.ico` moved from `assets/` to the root, so project sites without an icon no longer get a 404 for it
+- Both pages scroll on short screens, such as a phone held sideways, where the card was cut off
+- The "Redirecting" line is easier to read
+- Share tags carry the image size and description, and the Twitter tags use `name` as X documents them
+- The sitemap lists 13 more live projects, 23 pages in all (it had 10): kinfolk, orbit, orrery, awesome-mcp-servers, awesome-skills, claude-cost-optimizer, code-arena, deploy-guide, InstagramLikesLeaderboard, itr-agent, sagas, skillcheck and tour-vibes
+- The sitemap no longer has `lastmod`, `changefreq` and `priority`: the dates were months old, and Google ignores the other two
+- README rewritten, with a figure of where each address goes
+
 ## [2.2.4] - 2026-12-28
 
 - The landing page carries the Simple Analytics text badge, which its free plan requires
